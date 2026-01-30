@@ -1,0 +1,29 @@
+{
+  "Pais": "Estados unidos de america",
+  "Poblacion total": 2,
+  "Estados": [
+    {
+      "nombre": "WY",
+      "poblacionTotalEstado": 6,
+      "Condados: ": [
+        {
+          "Lincoln": {
+            "Población_Condado": 3,
+            "Secciones_Condado": 2
+          }
+        },
+        {
+          "Matrona": {
+            "Población_Condado": 3,
+            "Secciones_condado": 2
+          }
+        }
+      ]
+    },
+    {
+      "WA": [
+
+      ]
+    }
+  ]
+}
